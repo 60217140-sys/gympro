@@ -34,3 +34,6 @@ Thumbs.db
 
 /database/*.sqlite
 /database/*.sqlite-journal
+
+/database/*.sqlite
+/database/*.sqlite-journal
